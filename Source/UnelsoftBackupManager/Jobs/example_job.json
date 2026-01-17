@@ -1,0 +1,24 @@
+{
+    "ServerIP": "127.0.0.1",
+    "Port": "3306",
+    "DbUser": "root",
+    "DbPasswordEncrypted": "YOUR_ENCRYPTED_PASSWORD_HERE",
+    "EmailTo": "admin@example.com",
+    "Databases": [
+        "example_db_1",
+        "example_db_2"
+    ],
+    "BackupPath": "C:\\Backups\\MyDatabaseBackup",
+    "SmtpServer": "smtp.gmail.com",
+    "SmtpPort": 587,
+    "SmtpSsl": true,
+    "SmtpUser": "notifications@example.com",
+    "SmtpPassEncrypted": "",
+    "EmailUseGmail": true,
+    "EmailNotifyOnTimeout": false,
+    "EmailTimeoutMinutes": 60,
+    "EmailSkipOnSuccess": true,
+    "EmailFrom": "backup-bot@example.com",
+    "EmailUser": "notifications@example.com",
+    "EmailPasswordEncrypted": ""
+}

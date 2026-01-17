@@ -1,0 +1,21 @@
+# User-specific
+.env
+.env.local
+*.user
+*.suo
+.vs/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Backups & Logs
+DB Backup/
+historial_backups.log
+*history.json
+
+# Temporary
+UnelsoftBackupStaging/
+build*.txt
+*_err.txt
+*.log
